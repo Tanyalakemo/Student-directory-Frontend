@@ -10,7 +10,7 @@ function Details() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch(`http://localhost:5000/students/${id}`)
+   fetch(`https://student-backend-infs-202.onrender.com/students/${id}`)
       .then((res) => {
         if (!res.ok) {
           throw new Error("Student not found or server error");

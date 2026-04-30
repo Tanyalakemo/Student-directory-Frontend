@@ -15,7 +15,7 @@ function AddStudent() {
     e.preventDefault();
 
     try {
-      const response = await fetch("http://localhost:5000/students", {
+      const response = await fetch("https://student-backend-infs-202.onrender.com/students", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

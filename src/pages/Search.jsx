@@ -6,7 +6,7 @@ function Search() {
   const [results, setResults] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:5000/students")
+    fetch("https://student-backend-infs-202.onrender.com/students")
       .then((res) => res.json())
       .then((data) => setStudents(data))
       .catch((err) => console.log(err));
