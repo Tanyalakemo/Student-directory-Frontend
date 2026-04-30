@@ -1,70 +1,84 @@
-# Getting Started with Create React App
+# 📚 Student Directory System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack web application for managing student records. Users can add, view, and search for students through a clean and responsive interface.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🌐 Live URL
 
-### `npm start`
+https://student-directory-frontend-rust.vercel.app/
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+| Layer | Technology |
+|---|---|
+| Frontend | React.js |
+| Backend | Node.js / Express |
+| Database | PostgreSQL (Supabase) |
+| Frontend Hosting | Vercel |
+| Backend Hosting | Render |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ✨ Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- 👥 View all students
+- ➕ Add a new student
+- 🔍 Search for students
+- 🔐 User authentication (Login & Register)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ⚙️ Setup Instructions
 
-### `npm run eject`
+### Prerequisites
+- Node.js installed
+- Git installed
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 1. Clone the repositories
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Frontend:
+git clone https://github.com/Tanyalakemo/Student-directory-Frontend.git
+cd Student-directory-Frontend
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Backend:
+git clone https://github.com/Tanyalakemo/Student-backend.git
+cd Student-backend
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 2. Install dependencies
+npm install
 
-## Learn More
+### 3. Configure environment variables
+Create a .env file in the backend folder:
+DATABASE_URL=your_supabase_connection_string
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 4. Run locally
+Frontend: npm start
+Backend: node server.js
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🗄️ Database
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The application uses Supabase (PostgreSQL) with the following tables:
+- Students - stores student records (FullName, Course, DOB, Gender, Contact, Residence)
+- Users - stores user accounts for authentication
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🚀 Deployment
 
-### Making a Progressive Web App
+| Service | Platform | URL |
+|---|---|---|
+| Frontend | Vercel | https://student-directory-frontend-rust.vercel.app/ |
+| Backend | Render | https://student-backend-infs-202.onrender.com |
+| Database | Supabase | PostgreSQL (cloud) |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 👩‍💻 Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Tanyalakemo
+GitHub: https://github.com/Tanyalakemo
