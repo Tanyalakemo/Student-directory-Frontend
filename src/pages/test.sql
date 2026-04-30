@@ -3,26 +3,32 @@ USE StudentDirectoryDB;
 GO
 
 CREATE TABLE Students (
-    StudentID INT PRIMARY KEY IDENTITY(1,1),
-    FirstName VARCHAR(50) NOT NULL,
-    LastName VARCHAR(50) NOT NULL,
-    Email VARCHAR(100) UNIQUE NOT NULL,
-    Phone VARCHAR(20),
-    CreatedAt DATETIME DEFAULT GETDATE()
+    StudentID INT IDENTITY(1,1) PRIMARY KEY,
+    FullName VARCHAR(150),
+    Course VARCHAR(100)
 );
 
-CREATE TABLE Courses (
-    CourseID INT PRIMARY KEY IDENTITY(1,1),
-    CourseName VARCHAR(100) NOT NULL,
-    CourseCode VARCHAR(20) UNIQUE NOT NULL
+
+ALTER TABLE Students
+ADD DOB DATE,
+    Gender VARCHAR(10),
+    Contact VARCHAR(20),
+    Residence VARCHAR(100);
+
+    DELETE FROM Students;  
+
+    DBCC CHECKIDENT ('Students', RESEED, 0);
+
+    CREATE TABLE Users (
+    UserID INT IDENTITY(1,1) PRIMARY KEY,
+    Username VARCHAR(50) UNIQUE NOT NULL,
+    PasswordHash VARCHAR(255) NOT NULL,
+    Role VARCHAR(20) NOT NULL
 );
 
-CREATE TABLE Enrolments (
-    EnrolmentID INT PRIMARY KEY IDENTITY(1,1),
-    StudentID INT NOT NULL,
-    CourseID INT NOT NULL,
-    EnrolDate DATETIME DEFAULT GETDATE(),
-
-    FOREIGN KEY (StudentID) REFERENCES Students(StudentID),
-    FOREIGN KEY (CourseID) REFERENCES Courses(CourseID)
+INSERT INTO Users (Username, PasswordHash, Role)
+VALUES (
+  'admin',
+  '$2b$10$zX27NtaA6pr4jO6mvQAPC.Pl3EgQ/aHwCHtxpZIPFVsbQt9d/r0NC',
+  'admin'
 );
