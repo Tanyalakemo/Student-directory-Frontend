@@ -1,0 +1,28 @@
+
+USE StudentDirectoryDB;
+GO
+
+CREATE TABLE Students (
+    StudentID INT PRIMARY KEY IDENTITY(1,1),
+    FirstName VARCHAR(50) NOT NULL,
+    LastName VARCHAR(50) NOT NULL,
+    Email VARCHAR(100) UNIQUE NOT NULL,
+    Phone VARCHAR(20),
+    CreatedAt DATETIME DEFAULT GETDATE()
+);
+
+CREATE TABLE Courses (
+    CourseID INT PRIMARY KEY IDENTITY(1,1),
+    CourseName VARCHAR(100) NOT NULL,
+    CourseCode VARCHAR(20) UNIQUE NOT NULL
+);
+
+CREATE TABLE Enrolments (
+    EnrolmentID INT PRIMARY KEY IDENTITY(1,1),
+    StudentID INT NOT NULL,
+    CourseID INT NOT NULL,
+    EnrolDate DATETIME DEFAULT GETDATE(),
+
+    FOREIGN KEY (StudentID) REFERENCES Students(StudentID),
+    FOREIGN KEY (CourseID) REFERENCES Courses(CourseID)
+);
